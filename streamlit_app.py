@@ -412,12 +412,6 @@ st.markdown(
             <span class="brand-mark">♻</span>
             <span>REPURPOSE AI</span>
         </div>
-        <div class="nav-links">
-            <a class="active" href="#klasifikasi">KLASIFIKASI</a>
-            <a href="#kategori">KATEGORI</a>
-            <a href="#proses">PROSES CNN</a>
-            <a href="#riwayat">RIWAYAT</a>
-        </div>
     </div>
     """,
     unsafe_allow_html=True,
